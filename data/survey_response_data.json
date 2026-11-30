@@ -1,0 +1,4340 @@
+{
+  "dataset_name": "FormCraft Enterprise Survey Submissions Benchmark",
+  "version": "1.2.0",
+  "extracted_at": "2026-11-28T09:00:00Z",
+  "form_metadata": {
+    "form_id": "FORM-101",
+    "title": "Customer CSAT & Product Feedback Survey",
+    "total_steps": 4,
+    "fields_evaluated": 12,
+    "conditional_rules_active": 3
+  },
+  "metrics_summary": {
+    "total_submissions": 120,
+    "average_nps": 8.38,
+    "promoter_percentage": 48.3,
+    "average_completion_sec": 143.2
+  },
+  "submissions": [
+    {
+      "submission_id": "SUB-2026-10001",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-01T17:05:37.552250Z",
+      "completion_time_seconds": 71,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "devops.architect27@palantir.com",
+        "job_role": "DevOps Architect",
+        "company_name": "Palantir Foundry",
+        "company_size": "1-50",
+        "geographic_country": "Germany"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Schema Compiler & JSON Schema Export",
+        "canvas_usability_rating": 5,
+        "latency_satisfaction": "Satisfied",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 9,
+        "nps_category": "Promoter",
+        "renewal_likelihood_pct": 85
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "The conditional branch evaluation is extremely fast and saved our team hours of custom React work.",
+        "opt_in_product_advisory_council": true,
+        "preferred_contact_method": "Email"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_815ef6d1",
+        "browser_engine": "Safari 18.1",
+        "device_category": "Desktop (macOS)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10002",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-01T22:17:19.880684Z",
+      "completion_time_seconds": 204,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "principal.solutions.architect45@atlassian.com",
+        "job_role": "Principal Solutions Architect",
+        "company_name": "Atlassian Cloud",
+        "company_size": "1-50",
+        "geographic_country": "United Kingdom"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Role-Based Field Permissions",
+        "canvas_usability_rating": 4,
+        "latency_satisfaction": "Satisfied",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 8,
+        "nps_category": "Passive",
+        "renewal_likelihood_pct": 93
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Would love to see native support for multi-column layout on mobile viewports.",
+        "opt_in_product_advisory_council": true,
+        "preferred_contact_method": "Slack Connect"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_1a2a73ed",
+        "browser_engine": "Chrome 131.0",
+        "device_category": "Desktop (Windows 11)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10003",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-02T01:58:37.897931Z",
+      "completion_time_seconds": 153,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "staff.software.engineer68@crowdstrike.com",
+        "job_role": "Staff Software Engineer",
+        "company_name": "CrowdStrike SecOps",
+        "company_size": "5000+",
+        "geographic_country": "Germany"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Real-Time Webhook Dispatcher",
+        "canvas_usability_rating": 5,
+        "latency_satisfaction": "Very Satisfied",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 9,
+        "nps_category": "Promoter",
+        "renewal_likelihood_pct": 96
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Great developer ergonomics. JSON Schema validation matches our OpenAPI specification perfectly.",
+        "opt_in_product_advisory_council": true,
+        "preferred_contact_method": "None"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_11ce5dd2",
+        "browser_engine": "Chrome 131.0",
+        "device_category": "Desktop (Linux x86_64)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10004",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-02T07:59:19.691790Z",
+      "completion_time_seconds": 139,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "devops.architect58@stripe.com",
+        "job_role": "DevOps Architect",
+        "company_name": "Stripe Fintech Labs",
+        "company_size": "201-1000",
+        "geographic_country": "Netherlands"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Role-Based Field Permissions",
+        "canvas_usability_rating": 3,
+        "latency_satisfaction": "Satisfied",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 5,
+        "nps_category": "Detractor",
+        "renewal_likelihood_pct": 71
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Form submission webhook reliability has been 100% since deployment. Excellent documentation.",
+        "opt_in_product_advisory_council": true,
+        "preferred_contact_method": "None"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_4458a885",
+        "browser_engine": "Safari 18.1",
+        "device_category": "Desktop (Linux x86_64)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10005",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-02T15:07:38.416809Z",
+      "completion_time_seconds": 108,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "devops.architect69@snowflake.com",
+        "job_role": "DevOps Architect",
+        "company_name": "Snowflake Systems",
+        "company_size": "1000-5000",
+        "geographic_country": "Singapore"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Role-Based Field Permissions",
+        "canvas_usability_rating": 5,
+        "latency_satisfaction": "Neutral",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 9,
+        "nps_category": "Promoter",
+        "renewal_likelihood_pct": 95
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "The drag-and-drop snapping is smooth and intuitive for our non-technical product marketing team.",
+        "opt_in_product_advisory_council": true,
+        "preferred_contact_method": "Email"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_d261a7ab",
+        "browser_engine": "Chrome 131.0",
+        "device_category": "Desktop (Windows 11)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10006",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-02T19:39:52.353610Z",
+      "completion_time_seconds": 81,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "senior.data.engineer93@palantir.com",
+        "job_role": "Senior Data Engineer",
+        "company_name": "Palantir Foundry",
+        "company_size": "1000-5000",
+        "geographic_country": "France"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Role-Based Field Permissions",
+        "canvas_usability_rating": 4,
+        "latency_satisfaction": "Satisfied",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 8,
+        "nps_category": "Passive",
+        "renewal_likelihood_pct": 93
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Would love to see native support for multi-column layout on mobile viewports.",
+        "opt_in_product_advisory_council": true,
+        "preferred_contact_method": "None"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_8fb5d27b",
+        "browser_engine": "Safari 18.1",
+        "device_category": "Desktop (Windows 11)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10007",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-03T02:30:48.073916Z",
+      "completion_time_seconds": 174,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "chief.technology.officer38@shopify.com",
+        "job_role": "Chief Technology Officer",
+        "company_name": "Shopify Core Platform",
+        "company_size": "51-200",
+        "geographic_country": "Netherlands"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Drag & Drop Form Canvas Builder",
+        "canvas_usability_rating": 5,
+        "latency_satisfaction": "Very Satisfied",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 10,
+        "nps_category": "Promoter",
+        "renewal_likelihood_pct": 89
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Needs more granular validation rules for international telephone numbers.",
+        "opt_in_product_advisory_council": true,
+        "preferred_contact_method": "None"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_6c12ace8",
+        "browser_engine": "Safari 18.1",
+        "device_category": "Desktop (macOS)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10008",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-03T06:36:02.133056Z",
+      "completion_time_seconds": 184,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "engineering.manager97@datadog.com",
+        "job_role": "Engineering Manager",
+        "company_name": "Datadog Enterprise",
+        "company_size": "1-50",
+        "geographic_country": "Singapore"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Role-Based Field Permissions",
+        "canvas_usability_rating": 5,
+        "latency_satisfaction": "Satisfied",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 9,
+        "nps_category": "Promoter",
+        "renewal_likelihood_pct": 94
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "The multi-step wizard transition animation feels slick and boosted our checkout conversion by 14%.",
+        "opt_in_product_advisory_council": true,
+        "preferred_contact_method": "Slack Connect"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_00d4af59",
+        "browser_engine": "Safari 18.1",
+        "device_category": "Desktop (Linux x86_64)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10009",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-03T11:37:37.982273Z",
+      "completion_time_seconds": 193,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "engineering.manager90@stripe.com",
+        "job_role": "Engineering Manager",
+        "company_name": "Stripe Fintech Labs",
+        "company_size": "201-1000",
+        "geographic_country": "Canada"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Conditional Field Logic Engine",
+        "canvas_usability_rating": 5,
+        "latency_satisfaction": "Satisfied",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 10,
+        "nps_category": "Promoter",
+        "renewal_likelihood_pct": 85
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Great developer ergonomics. JSON Schema validation matches our OpenAPI specification perfectly.",
+        "opt_in_product_advisory_council": false,
+        "preferred_contact_method": "Slack Connect"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_04fc6d82",
+        "browser_engine": "Chrome 131.0",
+        "device_category": "Desktop (Windows 11)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10010",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-03T19:31:37.255165Z",
+      "completion_time_seconds": 143,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "devops.architect20@atlassian.com",
+        "job_role": "DevOps Architect",
+        "company_name": "Atlassian Cloud",
+        "company_size": "1-50",
+        "geographic_country": "Netherlands"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Drag & Drop Form Canvas Builder",
+        "canvas_usability_rating": 4,
+        "latency_satisfaction": "Neutral",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 8,
+        "nps_category": "Passive",
+        "renewal_likelihood_pct": 89
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Needs more granular validation rules for international telephone numbers.",
+        "opt_in_product_advisory_council": false,
+        "preferred_contact_method": "None"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_2a45c2ab",
+        "browser_engine": "Firefox 133.0",
+        "device_category": "Desktop (Linux x86_64)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10011",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-04T01:00:08.959897Z",
+      "completion_time_seconds": 173,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "engineering.manager98@crowdstrike.com",
+        "job_role": "Engineering Manager",
+        "company_name": "CrowdStrike SecOps",
+        "company_size": "51-200",
+        "geographic_country": "Singapore"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Real-Time Webhook Dispatcher",
+        "canvas_usability_rating": 3,
+        "latency_satisfaction": "Neutral",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 6,
+        "nps_category": "Detractor",
+        "renewal_likelihood_pct": 74
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Great developer ergonomics. JSON Schema validation matches our OpenAPI specification perfectly.",
+        "opt_in_product_advisory_council": false,
+        "preferred_contact_method": "Email"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_3f76be1d",
+        "browser_engine": "Chrome 131.0",
+        "device_category": "Desktop (macOS)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10012",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-04T04:25:06.721293Z",
+      "completion_time_seconds": 206,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "devops.architect19@datadog.com",
+        "job_role": "DevOps Architect",
+        "company_name": "Datadog Enterprise",
+        "company_size": "1-50",
+        "geographic_country": "Canada"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Drag & Drop Form Canvas Builder",
+        "canvas_usability_rating": 4,
+        "latency_satisfaction": "Very Satisfied",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 8,
+        "nps_category": "Passive",
+        "renewal_likelihood_pct": 87
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Great developer ergonomics. JSON Schema validation matches our OpenAPI specification perfectly.",
+        "opt_in_product_advisory_council": true,
+        "preferred_contact_method": "Slack Connect"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_ab4220a7",
+        "browser_engine": "Firefox 133.0",
+        "device_category": "Desktop (macOS)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10013",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-04T10:42:10.844397Z",
+      "completion_time_seconds": 186,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "principal.solutions.architect34@airbnb.com",
+        "job_role": "Principal Solutions Architect",
+        "company_name": "Airbnb Infra",
+        "company_size": "1-50",
+        "geographic_country": "Germany"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Role-Based Field Permissions",
+        "canvas_usability_rating": 4,
+        "latency_satisfaction": "Satisfied",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 8,
+        "nps_category": "Passive",
+        "renewal_likelihood_pct": 98
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "The multi-step wizard transition animation feels slick and boosted our checkout conversion by 14%.",
+        "opt_in_product_advisory_council": false,
+        "preferred_contact_method": "None"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_0dde29a6",
+        "browser_engine": "Safari 18.1",
+        "device_category": "Desktop (Linux x86_64)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10014",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-04T17:56:17.679568Z",
+      "completion_time_seconds": 90,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "senior.data.engineer41@stripe.com",
+        "job_role": "Senior Data Engineer",
+        "company_name": "Stripe Fintech Labs",
+        "company_size": "51-200",
+        "geographic_country": "Canada"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Schema Compiler & JSON Schema Export",
+        "canvas_usability_rating": 4,
+        "latency_satisfaction": "Satisfied",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 7,
+        "nps_category": "Passive",
+        "renewal_likelihood_pct": 73
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Would love to see native support for multi-column layout on mobile viewports.",
+        "opt_in_product_advisory_council": false,
+        "preferred_contact_method": "Slack Connect"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_3ff350bf",
+        "browser_engine": "Chrome 131.0",
+        "device_category": "Desktop (Windows 11)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10015",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-04T22:45:04.632316Z",
+      "completion_time_seconds": 205,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "engineering.manager21@datadog.com",
+        "job_role": "Engineering Manager",
+        "company_name": "Datadog Enterprise",
+        "company_size": "51-200",
+        "geographic_country": "United Kingdom"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Real-Time Webhook Dispatcher",
+        "canvas_usability_rating": 4,
+        "latency_satisfaction": "Satisfied",
+        "used_conditional_logic": false
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 7,
+        "nps_category": "Passive",
+        "renewal_likelihood_pct": 66
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "The drag-and-drop snapping is smooth and intuitive for our non-technical product marketing team.",
+        "opt_in_product_advisory_council": false,
+        "preferred_contact_method": "Email"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_2a25a888",
+        "browser_engine": "Firefox 133.0",
+        "device_category": "Desktop (macOS)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10016",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-05T04:56:33.736167Z",
+      "completion_time_seconds": 132,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "principal.solutions.architect64@twilio.com",
+        "job_role": "Principal Solutions Architect",
+        "company_name": "Twilio Communications",
+        "company_size": "5000+",
+        "geographic_country": "Netherlands"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Conditional Field Logic Engine",
+        "canvas_usability_rating": 5,
+        "latency_satisfaction": "Very Satisfied",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 10,
+        "nps_category": "Promoter",
+        "renewal_likelihood_pct": 91
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "The conditional branch evaluation is extremely fast and saved our team hours of custom React work.",
+        "opt_in_product_advisory_council": true,
+        "preferred_contact_method": "None"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_504867ba",
+        "browser_engine": "Chrome 131.0",
+        "device_category": "Desktop (macOS)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10017",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-05T08:52:41.853426Z",
+      "completion_time_seconds": 193,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "engineering.manager17@snowflake.com",
+        "job_role": "Engineering Manager",
+        "company_name": "Snowflake Systems",
+        "company_size": "5000+",
+        "geographic_country": "Germany"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Conditional Field Logic Engine",
+        "canvas_usability_rating": 5,
+        "latency_satisfaction": "Very Satisfied",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 10,
+        "nps_category": "Promoter",
+        "renewal_likelihood_pct": 92
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "The multi-step wizard transition animation feels slick and boosted our checkout conversion by 14%.",
+        "opt_in_product_advisory_council": true,
+        "preferred_contact_method": "None"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_3f07f814",
+        "browser_engine": "Safari 18.1",
+        "device_category": "Desktop (Linux x86_64)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10018",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-05T12:15:17.972939Z",
+      "completion_time_seconds": 85,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "engineering.manager43@shopify.com",
+        "job_role": "Engineering Manager",
+        "company_name": "Shopify Core Platform",
+        "company_size": "51-200",
+        "geographic_country": "Australia"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Conditional Field Logic Engine",
+        "canvas_usability_rating": 4,
+        "latency_satisfaction": "Satisfied",
+        "used_conditional_logic": false
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 8,
+        "nps_category": "Passive",
+        "renewal_likelihood_pct": 89
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Needs more granular validation rules for international telephone numbers.",
+        "opt_in_product_advisory_council": false,
+        "preferred_contact_method": "Slack Connect"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_50f0fd0a",
+        "browser_engine": "Chrome 131.0",
+        "device_category": "Desktop (macOS)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10019",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-05T19:23:14.328738Z",
+      "completion_time_seconds": 209,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "vp.of.engineering37@hubspot.com",
+        "job_role": "VP of Engineering",
+        "company_name": "HubSpot Tech",
+        "company_size": "5000+",
+        "geographic_country": "Singapore"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Conditional Field Logic Engine",
+        "canvas_usability_rating": 3,
+        "latency_satisfaction": "Satisfied",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 4,
+        "nps_category": "Detractor",
+        "renewal_likelihood_pct": 67
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Form submission webhook reliability has been 100% since deployment. Excellent documentation.",
+        "opt_in_product_advisory_council": false,
+        "preferred_contact_method": "Email"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_702cdd20",
+        "browser_engine": "Safari 18.1",
+        "device_category": "Desktop (Linux x86_64)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10020",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-06T00:16:47.340687Z",
+      "completion_time_seconds": 200,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "engineering.manager94@twilio.com",
+        "job_role": "Engineering Manager",
+        "company_name": "Twilio Communications",
+        "company_size": "1-50",
+        "geographic_country": "United Kingdom"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Multi-Step Wizard Progress Flow",
+        "canvas_usability_rating": 4,
+        "latency_satisfaction": "Very Satisfied",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 7,
+        "nps_category": "Passive",
+        "renewal_likelihood_pct": 83
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Great developer ergonomics. JSON Schema validation matches our OpenAPI specification perfectly.",
+        "opt_in_product_advisory_council": true,
+        "preferred_contact_method": "Slack Connect"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_48212ddb",
+        "browser_engine": "Safari 18.1",
+        "device_category": "Desktop (macOS)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10021",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-06T07:23:55.275107Z",
+      "completion_time_seconds": 117,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "director.of.it.infrastructure72@hubspot.com",
+        "job_role": "Director of IT Infrastructure",
+        "company_name": "HubSpot Tech",
+        "company_size": "201-1000",
+        "geographic_country": "United States"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Drag & Drop Form Canvas Builder",
+        "canvas_usability_rating": 5,
+        "latency_satisfaction": "Neutral",
+        "used_conditional_logic": false
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 9,
+        "nps_category": "Promoter",
+        "renewal_likelihood_pct": 93
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "The conditional branch evaluation is extremely fast and saved our team hours of custom React work.",
+        "opt_in_product_advisory_council": true,
+        "preferred_contact_method": "Slack Connect"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_c56811cd",
+        "browser_engine": "Chrome 131.0",
+        "device_category": "Desktop (Linux x86_64)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10022",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-06T13:55:16.363272Z",
+      "completion_time_seconds": 106,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "engineering.manager64@crowdstrike.com",
+        "job_role": "Engineering Manager",
+        "company_name": "CrowdStrike SecOps",
+        "company_size": "5000+",
+        "geographic_country": "United States"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Drag & Drop Form Canvas Builder",
+        "canvas_usability_rating": 5,
+        "latency_satisfaction": "Very Satisfied",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 9,
+        "nps_category": "Promoter",
+        "renewal_likelihood_pct": 86
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "The drag-and-drop snapping is smooth and intuitive for our non-technical product marketing team.",
+        "opt_in_product_advisory_council": false,
+        "preferred_contact_method": "None"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_8d7248e2",
+        "browser_engine": "Chrome 131.0",
+        "device_category": "Desktop (Windows 11)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10023",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-06T16:05:49.335091Z",
+      "completion_time_seconds": 143,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "staff.software.engineer36@shopify.com",
+        "job_role": "Staff Software Engineer",
+        "company_name": "Shopify Core Platform",
+        "company_size": "51-200",
+        "geographic_country": "Germany"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Multi-Step Wizard Progress Flow",
+        "canvas_usability_rating": 4,
+        "latency_satisfaction": "Neutral",
+        "used_conditional_logic": false
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 8,
+        "nps_category": "Passive",
+        "renewal_likelihood_pct": 89
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Would love to see native support for multi-column layout on mobile viewports.",
+        "opt_in_product_advisory_council": true,
+        "preferred_contact_method": "Email"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_e1a47e10",
+        "browser_engine": "Firefox 133.0",
+        "device_category": "Desktop (macOS)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10024",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-06T21:47:58.223714Z",
+      "completion_time_seconds": 150,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "chief.technology.officer41@okta.com",
+        "job_role": "Chief Technology Officer",
+        "company_name": "Okta Identity",
+        "company_size": "201-1000",
+        "geographic_country": "United Kingdom"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Role-Based Field Permissions",
+        "canvas_usability_rating": 5,
+        "latency_satisfaction": "Very Satisfied",
+        "used_conditional_logic": false
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 10,
+        "nps_category": "Promoter",
+        "renewal_likelihood_pct": 86
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "The drag-and-drop snapping is smooth and intuitive for our non-technical product marketing team.",
+        "opt_in_product_advisory_council": false,
+        "preferred_contact_method": "Email"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_33173470",
+        "browser_engine": "Firefox 133.0",
+        "device_category": "Desktop (Windows 11)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10025",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-07T03:47:24.879777Z",
+      "completion_time_seconds": 123,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "devops.architect52@airbnb.com",
+        "job_role": "DevOps Architect",
+        "company_name": "Airbnb Infra",
+        "company_size": "201-1000",
+        "geographic_country": "Germany"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Multi-Step Wizard Progress Flow",
+        "canvas_usability_rating": 4,
+        "latency_satisfaction": "Satisfied",
+        "used_conditional_logic": false
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 8,
+        "nps_category": "Passive",
+        "renewal_likelihood_pct": 95
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "The conditional branch evaluation is extremely fast and saved our team hours of custom React work.",
+        "opt_in_product_advisory_council": true,
+        "preferred_contact_method": "Slack Connect"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_2db69edb",
+        "browser_engine": "Safari 18.1",
+        "device_category": "Desktop (Windows 11)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10026",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-07T08:14:57.131051Z",
+      "completion_time_seconds": 176,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "senior.data.engineer87@airbnb.com",
+        "job_role": "Senior Data Engineer",
+        "company_name": "Airbnb Infra",
+        "company_size": "5000+",
+        "geographic_country": "Germany"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Real-Time Webhook Dispatcher",
+        "canvas_usability_rating": 4,
+        "latency_satisfaction": "Neutral",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 8,
+        "nps_category": "Passive",
+        "renewal_likelihood_pct": 93
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "The conditional branch evaluation is extremely fast and saved our team hours of custom React work.",
+        "opt_in_product_advisory_council": false,
+        "preferred_contact_method": "Email"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_85197ff4",
+        "browser_engine": "Safari 18.1",
+        "device_category": "Desktop (Linux x86_64)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10027",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-07T16:24:20.797188Z",
+      "completion_time_seconds": 115,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "vp.of.engineering52@okta.com",
+        "job_role": "VP of Engineering",
+        "company_name": "Okta Identity",
+        "company_size": "5000+",
+        "geographic_country": "Australia"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Role-Based Field Permissions",
+        "canvas_usability_rating": 4,
+        "latency_satisfaction": "Very Satisfied",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 8,
+        "nps_category": "Passive",
+        "renewal_likelihood_pct": 94
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Needs more granular validation rules for international telephone numbers.",
+        "opt_in_product_advisory_council": false,
+        "preferred_contact_method": "Slack Connect"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_6703b636",
+        "browser_engine": "Safari 18.1",
+        "device_category": "Desktop (Windows 11)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10028",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-07T21:15:43.951186Z",
+      "completion_time_seconds": 114,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "chief.technology.officer32@okta.com",
+        "job_role": "Chief Technology Officer",
+        "company_name": "Okta Identity",
+        "company_size": "5000+",
+        "geographic_country": "Singapore"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Real-Time Webhook Dispatcher",
+        "canvas_usability_rating": 4,
+        "latency_satisfaction": "Neutral",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 8,
+        "nps_category": "Passive",
+        "renewal_likelihood_pct": 94
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Form submission webhook reliability has been 100% since deployment. Excellent documentation.",
+        "opt_in_product_advisory_council": true,
+        "preferred_contact_method": "Slack Connect"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_c9277d9b",
+        "browser_engine": "Safari 18.1",
+        "device_category": "Desktop (Linux x86_64)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10029",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-08T03:09:12.066957Z",
+      "completion_time_seconds": 184,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "devops.architect70@hubspot.com",
+        "job_role": "DevOps Architect",
+        "company_name": "HubSpot Tech",
+        "company_size": "51-200",
+        "geographic_country": "Germany"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Multi-Step Wizard Progress Flow",
+        "canvas_usability_rating": 4,
+        "latency_satisfaction": "Neutral",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 8,
+        "nps_category": "Passive",
+        "renewal_likelihood_pct": 87
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "The drag-and-drop snapping is smooth and intuitive for our non-technical product marketing team.",
+        "opt_in_product_advisory_council": true,
+        "preferred_contact_method": "None"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_4f77a665",
+        "browser_engine": "Chrome 131.0",
+        "device_category": "Desktop (macOS)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10030",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-08T06:40:28.849630Z",
+      "completion_time_seconds": 76,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "principal.solutions.architect19@atlassian.com",
+        "job_role": "Principal Solutions Architect",
+        "company_name": "Atlassian Cloud",
+        "company_size": "1000-5000",
+        "geographic_country": "France"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Role-Based Field Permissions",
+        "canvas_usability_rating": 4,
+        "latency_satisfaction": "Neutral",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 8,
+        "nps_category": "Passive",
+        "renewal_likelihood_pct": 97
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "The multi-step wizard transition animation feels slick and boosted our checkout conversion by 14%.",
+        "opt_in_product_advisory_council": false,
+        "preferred_contact_method": "Email"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_25c73c44",
+        "browser_engine": "Safari 18.1",
+        "device_category": "Desktop (Linux x86_64)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10031",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-08T11:37:17.849247Z",
+      "completion_time_seconds": 92,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "devops.architect99@snowflake.com",
+        "job_role": "DevOps Architect",
+        "company_name": "Snowflake Systems",
+        "company_size": "5000+",
+        "geographic_country": "Netherlands"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Drag & Drop Form Canvas Builder",
+        "canvas_usability_rating": 5,
+        "latency_satisfaction": "Neutral",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 10,
+        "nps_category": "Promoter",
+        "renewal_likelihood_pct": 88
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "The multi-step wizard transition animation feels slick and boosted our checkout conversion by 14%.",
+        "opt_in_product_advisory_council": true,
+        "preferred_contact_method": "Slack Connect"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_aae65fc1",
+        "browser_engine": "Safari 18.1",
+        "device_category": "Desktop (Linux x86_64)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10032",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-08T19:25:20.150551Z",
+      "completion_time_seconds": 178,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "engineering.manager80@airbnb.com",
+        "job_role": "Engineering Manager",
+        "company_name": "Airbnb Infra",
+        "company_size": "1000-5000",
+        "geographic_country": "United Kingdom"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Role-Based Field Permissions",
+        "canvas_usability_rating": 5,
+        "latency_satisfaction": "Satisfied",
+        "used_conditional_logic": false
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 9,
+        "nps_category": "Promoter",
+        "renewal_likelihood_pct": 93
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "The drag-and-drop snapping is smooth and intuitive for our non-technical product marketing team.",
+        "opt_in_product_advisory_council": true,
+        "preferred_contact_method": "None"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_46fde062",
+        "browser_engine": "Safari 18.1",
+        "device_category": "Desktop (Windows 11)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10033",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-09T01:02:39.548055Z",
+      "completion_time_seconds": 135,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "director.of.it.infrastructure44@palantir.com",
+        "job_role": "Director of IT Infrastructure",
+        "company_name": "Palantir Foundry",
+        "company_size": "201-1000",
+        "geographic_country": "Australia"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Schema Compiler & JSON Schema Export",
+        "canvas_usability_rating": 4,
+        "latency_satisfaction": "Very Satisfied",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 8,
+        "nps_category": "Passive",
+        "renewal_likelihood_pct": 89
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Would love to see native support for multi-column layout on mobile viewports.",
+        "opt_in_product_advisory_council": false,
+        "preferred_contact_method": "None"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_271e3ee2",
+        "browser_engine": "Safari 18.1",
+        "device_category": "Desktop (macOS)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10034",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-09T04:21:01.773064Z",
+      "completion_time_seconds": 169,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "principal.solutions.architect17@airbnb.com",
+        "job_role": "Principal Solutions Architect",
+        "company_name": "Airbnb Infra",
+        "company_size": "51-200",
+        "geographic_country": "France"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Real-Time Webhook Dispatcher",
+        "canvas_usability_rating": 4,
+        "latency_satisfaction": "Neutral",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 8,
+        "nps_category": "Passive",
+        "renewal_likelihood_pct": 97
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "The multi-step wizard transition animation feels slick and boosted our checkout conversion by 14%.",
+        "opt_in_product_advisory_council": true,
+        "preferred_contact_method": "Slack Connect"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_4c71e0fe",
+        "browser_engine": "Firefox 133.0",
+        "device_category": "Desktop (Windows 11)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10035",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-09T11:41:56.616769Z",
+      "completion_time_seconds": 204,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "devops.architect38@brex.com",
+        "job_role": "DevOps Architect",
+        "company_name": "Brex Financial",
+        "company_size": "201-1000",
+        "geographic_country": "France"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Real-Time Webhook Dispatcher",
+        "canvas_usability_rating": 5,
+        "latency_satisfaction": "Very Satisfied",
+        "used_conditional_logic": false
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 10,
+        "nps_category": "Promoter",
+        "renewal_likelihood_pct": 95
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Needs more granular validation rules for international telephone numbers.",
+        "opt_in_product_advisory_council": false,
+        "preferred_contact_method": "None"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_2a405f12",
+        "browser_engine": "Firefox 133.0",
+        "device_category": "Desktop (macOS)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10036",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-09T18:55:29.336564Z",
+      "completion_time_seconds": 201,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "chief.technology.officer82@atlassian.com",
+        "job_role": "Chief Technology Officer",
+        "company_name": "Atlassian Cloud",
+        "company_size": "1-50",
+        "geographic_country": "Germany"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Role-Based Field Permissions",
+        "canvas_usability_rating": 4,
+        "latency_satisfaction": "Satisfied",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 7,
+        "nps_category": "Passive",
+        "renewal_likelihood_pct": 74
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Would love to see native support for multi-column layout on mobile viewports.",
+        "opt_in_product_advisory_council": true,
+        "preferred_contact_method": "Slack Connect"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_610cf373",
+        "browser_engine": "Firefox 133.0",
+        "device_category": "Desktop (macOS)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10037",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-09T22:22:23.978523Z",
+      "completion_time_seconds": 151,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "chief.technology.officer63@twilio.com",
+        "job_role": "Chief Technology Officer",
+        "company_name": "Twilio Communications",
+        "company_size": "201-1000",
+        "geographic_country": "Germany"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Real-Time Webhook Dispatcher",
+        "canvas_usability_rating": 5,
+        "latency_satisfaction": "Very Satisfied",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 10,
+        "nps_category": "Promoter",
+        "renewal_likelihood_pct": 96
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Would love to see native support for multi-column layout on mobile viewports.",
+        "opt_in_product_advisory_council": true,
+        "preferred_contact_method": "None"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_0a4e5b70",
+        "browser_engine": "Chrome 131.0",
+        "device_category": "Desktop (macOS)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10038",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-10T02:52:39.023980Z",
+      "completion_time_seconds": 70,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "devops.architect70@snowflake.com",
+        "job_role": "DevOps Architect",
+        "company_name": "Snowflake Systems",
+        "company_size": "1-50",
+        "geographic_country": "Canada"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Real-Time Webhook Dispatcher",
+        "canvas_usability_rating": 5,
+        "latency_satisfaction": "Neutral",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 9,
+        "nps_category": "Promoter",
+        "renewal_likelihood_pct": 96
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Would love to see native support for multi-column layout on mobile viewports.",
+        "opt_in_product_advisory_council": true,
+        "preferred_contact_method": "Email"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_f6f7f0cc",
+        "browser_engine": "Firefox 133.0",
+        "device_category": "Desktop (macOS)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10039",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-10T09:51:24.733644Z",
+      "completion_time_seconds": 144,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "chief.technology.officer35@airbnb.com",
+        "job_role": "Chief Technology Officer",
+        "company_name": "Airbnb Infra",
+        "company_size": "1-50",
+        "geographic_country": "Canada"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Drag & Drop Form Canvas Builder",
+        "canvas_usability_rating": 5,
+        "latency_satisfaction": "Neutral",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 9,
+        "nps_category": "Promoter",
+        "renewal_likelihood_pct": 88
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "The drag-and-drop snapping is smooth and intuitive for our non-technical product marketing team.",
+        "opt_in_product_advisory_council": true,
+        "preferred_contact_method": "Slack Connect"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_8861fe18",
+        "browser_engine": "Firefox 133.0",
+        "device_category": "Desktop (Linux x86_64)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10040",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-10T14:32:42.815102Z",
+      "completion_time_seconds": 194,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "staff.software.engineer72@airbnb.com",
+        "job_role": "Staff Software Engineer",
+        "company_name": "Airbnb Infra",
+        "company_size": "1-50",
+        "geographic_country": "France"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Multi-Step Wizard Progress Flow",
+        "canvas_usability_rating": 5,
+        "latency_satisfaction": "Neutral",
+        "used_conditional_logic": false
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 9,
+        "nps_category": "Promoter",
+        "renewal_likelihood_pct": 89
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "The multi-step wizard transition animation feels slick and boosted our checkout conversion by 14%.",
+        "opt_in_product_advisory_council": true,
+        "preferred_contact_method": "None"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_859131d2",
+        "browser_engine": "Safari 18.1",
+        "device_category": "Desktop (Windows 11)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10041",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-10T21:00:07.409451Z",
+      "completion_time_seconds": 202,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "principal.solutions.architect85@airbnb.com",
+        "job_role": "Principal Solutions Architect",
+        "company_name": "Airbnb Infra",
+        "company_size": "201-1000",
+        "geographic_country": "Australia"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Conditional Field Logic Engine",
+        "canvas_usability_rating": 5,
+        "latency_satisfaction": "Very Satisfied",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 10,
+        "nps_category": "Promoter",
+        "renewal_likelihood_pct": 99
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Would love to see native support for multi-column layout on mobile viewports.",
+        "opt_in_product_advisory_council": false,
+        "preferred_contact_method": "None"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_9c3eb2d5",
+        "browser_engine": "Safari 18.1",
+        "device_category": "Desktop (Windows 11)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10042",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-11T01:24:43.008543Z",
+      "completion_time_seconds": 191,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "head.of.product37@brex.com",
+        "job_role": "Head of Product",
+        "company_name": "Brex Financial",
+        "company_size": "201-1000",
+        "geographic_country": "Singapore"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Multi-Step Wizard Progress Flow",
+        "canvas_usability_rating": 5,
+        "latency_satisfaction": "Satisfied",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 10,
+        "nps_category": "Promoter",
+        "renewal_likelihood_pct": 85
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Great developer ergonomics. JSON Schema validation matches our OpenAPI specification perfectly.",
+        "opt_in_product_advisory_council": true,
+        "preferred_contact_method": "Email"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_3dc98290",
+        "browser_engine": "Safari 18.1",
+        "device_category": "Desktop (Windows 11)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10043",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-11T07:30:19.632970Z",
+      "completion_time_seconds": 126,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "principal.solutions.architect12@brex.com",
+        "job_role": "Principal Solutions Architect",
+        "company_name": "Brex Financial",
+        "company_size": "1-50",
+        "geographic_country": "Singapore"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Conditional Field Logic Engine",
+        "canvas_usability_rating": 5,
+        "latency_satisfaction": "Satisfied",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 9,
+        "nps_category": "Promoter",
+        "renewal_likelihood_pct": 94
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Needs more granular validation rules for international telephone numbers.",
+        "opt_in_product_advisory_council": false,
+        "preferred_contact_method": "Slack Connect"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_8db06746",
+        "browser_engine": "Safari 18.1",
+        "device_category": "Desktop (Windows 11)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10044",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-11T12:45:34.073530Z",
+      "completion_time_seconds": 205,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "principal.solutions.architect49@twilio.com",
+        "job_role": "Principal Solutions Architect",
+        "company_name": "Twilio Communications",
+        "company_size": "201-1000",
+        "geographic_country": "Canada"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Drag & Drop Form Canvas Builder",
+        "canvas_usability_rating": 4,
+        "latency_satisfaction": "Neutral",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 8,
+        "nps_category": "Passive",
+        "renewal_likelihood_pct": 95
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "The conditional branch evaluation is extremely fast and saved our team hours of custom React work.",
+        "opt_in_product_advisory_council": true,
+        "preferred_contact_method": "Email"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_3764fbda",
+        "browser_engine": "Safari 18.1",
+        "device_category": "Desktop (Windows 11)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10045",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-11T17:40:42.054763Z",
+      "completion_time_seconds": 199,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "vp.of.engineering47@palantir.com",
+        "job_role": "VP of Engineering",
+        "company_name": "Palantir Foundry",
+        "company_size": "51-200",
+        "geographic_country": "Australia"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Conditional Field Logic Engine",
+        "canvas_usability_rating": 5,
+        "latency_satisfaction": "Satisfied",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 9,
+        "nps_category": "Promoter",
+        "renewal_likelihood_pct": 89
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Form submission webhook reliability has been 100% since deployment. Excellent documentation.",
+        "opt_in_product_advisory_council": true,
+        "preferred_contact_method": "Email"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_8da8eee4",
+        "browser_engine": "Firefox 133.0",
+        "device_category": "Desktop (Linux x86_64)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10046",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-12T01:46:55.018192Z",
+      "completion_time_seconds": 190,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "staff.software.engineer46@atlassian.com",
+        "job_role": "Staff Software Engineer",
+        "company_name": "Atlassian Cloud",
+        "company_size": "1000-5000",
+        "geographic_country": "Netherlands"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Real-Time Webhook Dispatcher",
+        "canvas_usability_rating": 4,
+        "latency_satisfaction": "Satisfied",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 7,
+        "nps_category": "Passive",
+        "renewal_likelihood_pct": 61
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Form submission webhook reliability has been 100% since deployment. Excellent documentation.",
+        "opt_in_product_advisory_council": false,
+        "preferred_contact_method": "Email"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_d2762bdc",
+        "browser_engine": "Chrome 131.0",
+        "device_category": "Desktop (Windows 11)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10047",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-12T05:31:04.121706Z",
+      "completion_time_seconds": 78,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "director.of.it.infrastructure41@stripe.com",
+        "job_role": "Director of IT Infrastructure",
+        "company_name": "Stripe Fintech Labs",
+        "company_size": "1-50",
+        "geographic_country": "France"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Schema Compiler & JSON Schema Export",
+        "canvas_usability_rating": 4,
+        "latency_satisfaction": "Neutral",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 7,
+        "nps_category": "Passive",
+        "renewal_likelihood_pct": 84
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Great developer ergonomics. JSON Schema validation matches our OpenAPI specification perfectly.",
+        "opt_in_product_advisory_council": false,
+        "preferred_contact_method": "Slack Connect"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_e893be3d",
+        "browser_engine": "Firefox 133.0",
+        "device_category": "Desktop (Windows 11)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10048",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-12T12:27:16.739988Z",
+      "completion_time_seconds": 174,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "staff.software.engineer22@atlassian.com",
+        "job_role": "Staff Software Engineer",
+        "company_name": "Atlassian Cloud",
+        "company_size": "51-200",
+        "geographic_country": "Canada"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Multi-Step Wizard Progress Flow",
+        "canvas_usability_rating": 4,
+        "latency_satisfaction": "Neutral",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 8,
+        "nps_category": "Passive",
+        "renewal_likelihood_pct": 90
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Would love to see native support for multi-column layout on mobile viewports.",
+        "opt_in_product_advisory_council": true,
+        "preferred_contact_method": "None"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_1337739e",
+        "browser_engine": "Chrome 131.0",
+        "device_category": "Desktop (macOS)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10049",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-12T16:11:35.586720Z",
+      "completion_time_seconds": 185,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "devops.architect46@twilio.com",
+        "job_role": "DevOps Architect",
+        "company_name": "Twilio Communications",
+        "company_size": "1000-5000",
+        "geographic_country": "Germany"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Role-Based Field Permissions",
+        "canvas_usability_rating": 4,
+        "latency_satisfaction": "Very Satisfied",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 8,
+        "nps_category": "Passive",
+        "renewal_likelihood_pct": 91
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "The multi-step wizard transition animation feels slick and boosted our checkout conversion by 14%.",
+        "opt_in_product_advisory_council": true,
+        "preferred_contact_method": "None"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_398d1ca6",
+        "browser_engine": "Safari 18.1",
+        "device_category": "Desktop (macOS)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10050",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-12T23:38:34.096691Z",
+      "completion_time_seconds": 101,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "head.of.product86@twilio.com",
+        "job_role": "Head of Product",
+        "company_name": "Twilio Communications",
+        "company_size": "5000+",
+        "geographic_country": "Singapore"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Real-Time Webhook Dispatcher",
+        "canvas_usability_rating": 4,
+        "latency_satisfaction": "Very Satisfied",
+        "used_conditional_logic": false
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 7,
+        "nps_category": "Passive",
+        "renewal_likelihood_pct": 82
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Form submission webhook reliability has been 100% since deployment. Excellent documentation.",
+        "opt_in_product_advisory_council": false,
+        "preferred_contact_method": "Slack Connect"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_801ef1da",
+        "browser_engine": "Safari 18.1",
+        "device_category": "Desktop (Windows 11)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10051",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-13T03:18:26.134445Z",
+      "completion_time_seconds": 75,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "senior.data.engineer42@atlassian.com",
+        "job_role": "Senior Data Engineer",
+        "company_name": "Atlassian Cloud",
+        "company_size": "1-50",
+        "geographic_country": "Germany"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Conditional Field Logic Engine",
+        "canvas_usability_rating": 5,
+        "latency_satisfaction": "Neutral",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 10,
+        "nps_category": "Promoter",
+        "renewal_likelihood_pct": 93
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Great developer ergonomics. JSON Schema validation matches our OpenAPI specification perfectly.",
+        "opt_in_product_advisory_council": true,
+        "preferred_contact_method": "Email"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_7872bdeb",
+        "browser_engine": "Safari 18.1",
+        "device_category": "Desktop (Linux x86_64)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10052",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-13T08:49:28.900838Z",
+      "completion_time_seconds": 136,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "chief.technology.officer72@okta.com",
+        "job_role": "Chief Technology Officer",
+        "company_name": "Okta Identity",
+        "company_size": "1-50",
+        "geographic_country": "Netherlands"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Multi-Step Wizard Progress Flow",
+        "canvas_usability_rating": 4,
+        "latency_satisfaction": "Satisfied",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 7,
+        "nps_category": "Passive",
+        "renewal_likelihood_pct": 70
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Needs more granular validation rules for international telephone numbers.",
+        "opt_in_product_advisory_council": true,
+        "preferred_contact_method": "Email"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_546e035a",
+        "browser_engine": "Firefox 133.0",
+        "device_category": "Desktop (Linux x86_64)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10053",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-13T14:31:56.385054Z",
+      "completion_time_seconds": 167,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "engineering.manager68@datadog.com",
+        "job_role": "Engineering Manager",
+        "company_name": "Datadog Enterprise",
+        "company_size": "1-50",
+        "geographic_country": "Australia"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Multi-Step Wizard Progress Flow",
+        "canvas_usability_rating": 5,
+        "latency_satisfaction": "Satisfied",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 10,
+        "nps_category": "Promoter",
+        "renewal_likelihood_pct": 97
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "The drag-and-drop snapping is smooth and intuitive for our non-technical product marketing team.",
+        "opt_in_product_advisory_council": true,
+        "preferred_contact_method": "None"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_de8ede0b",
+        "browser_engine": "Safari 18.1",
+        "device_category": "Desktop (Windows 11)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10054",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-13T19:42:41.995894Z",
+      "completion_time_seconds": 113,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "principal.solutions.architect66@okta.com",
+        "job_role": "Principal Solutions Architect",
+        "company_name": "Okta Identity",
+        "company_size": "1-50",
+        "geographic_country": "Canada"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Multi-Step Wizard Progress Flow",
+        "canvas_usability_rating": 5,
+        "latency_satisfaction": "Neutral",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 9,
+        "nps_category": "Promoter",
+        "renewal_likelihood_pct": 94
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "The multi-step wizard transition animation feels slick and boosted our checkout conversion by 14%.",
+        "opt_in_product_advisory_council": false,
+        "preferred_contact_method": "Email"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_0763fcd0",
+        "browser_engine": "Safari 18.1",
+        "device_category": "Desktop (Linux x86_64)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10055",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-14T02:43:02.364815Z",
+      "completion_time_seconds": 105,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "staff.software.engineer62@hubspot.com",
+        "job_role": "Staff Software Engineer",
+        "company_name": "HubSpot Tech",
+        "company_size": "1-50",
+        "geographic_country": "Canada"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Drag & Drop Form Canvas Builder",
+        "canvas_usability_rating": 4,
+        "latency_satisfaction": "Satisfied",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 8,
+        "nps_category": "Passive",
+        "renewal_likelihood_pct": 89
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "The multi-step wizard transition animation feels slick and boosted our checkout conversion by 14%.",
+        "opt_in_product_advisory_council": false,
+        "preferred_contact_method": "None"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_b495db4e",
+        "browser_engine": "Firefox 133.0",
+        "device_category": "Desktop (Windows 11)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10056",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-14T08:21:19.524196Z",
+      "completion_time_seconds": 185,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "engineering.manager59@snowflake.com",
+        "job_role": "Engineering Manager",
+        "company_name": "Snowflake Systems",
+        "company_size": "51-200",
+        "geographic_country": "United Kingdom"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Drag & Drop Form Canvas Builder",
+        "canvas_usability_rating": 4,
+        "latency_satisfaction": "Satisfied",
+        "used_conditional_logic": false
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 8,
+        "nps_category": "Passive",
+        "renewal_likelihood_pct": 95
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "The drag-and-drop snapping is smooth and intuitive for our non-technical product marketing team.",
+        "opt_in_product_advisory_council": false,
+        "preferred_contact_method": "Email"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_486822b9",
+        "browser_engine": "Safari 18.1",
+        "device_category": "Desktop (Windows 11)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10057",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-14T13:51:58.161953Z",
+      "completion_time_seconds": 190,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "principal.solutions.architect71@hubspot.com",
+        "job_role": "Principal Solutions Architect",
+        "company_name": "HubSpot Tech",
+        "company_size": "201-1000",
+        "geographic_country": "Australia"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Schema Compiler & JSON Schema Export",
+        "canvas_usability_rating": 5,
+        "latency_satisfaction": "Neutral",
+        "used_conditional_logic": false
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 10,
+        "nps_category": "Promoter",
+        "renewal_likelihood_pct": 99
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Form submission webhook reliability has been 100% since deployment. Excellent documentation.",
+        "opt_in_product_advisory_council": true,
+        "preferred_contact_method": "None"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_3d225c30",
+        "browser_engine": "Safari 18.1",
+        "device_category": "Desktop (Windows 11)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10058",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-14T17:00:39.216743Z",
+      "completion_time_seconds": 170,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "principal.solutions.architect58@crowdstrike.com",
+        "job_role": "Principal Solutions Architect",
+        "company_name": "CrowdStrike SecOps",
+        "company_size": "1000-5000",
+        "geographic_country": "United Kingdom"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Real-Time Webhook Dispatcher",
+        "canvas_usability_rating": 4,
+        "latency_satisfaction": "Very Satisfied",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 7,
+        "nps_category": "Passive",
+        "renewal_likelihood_pct": 76
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Great developer ergonomics. JSON Schema validation matches our OpenAPI specification perfectly.",
+        "opt_in_product_advisory_council": false,
+        "preferred_contact_method": "Email"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_dfcaf0b7",
+        "browser_engine": "Firefox 133.0",
+        "device_category": "Desktop (macOS)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10059",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-14T23:39:04.353259Z",
+      "completion_time_seconds": 181,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "head.of.product93@airbnb.com",
+        "job_role": "Head of Product",
+        "company_name": "Airbnb Infra",
+        "company_size": "51-200",
+        "geographic_country": "Germany"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Real-Time Webhook Dispatcher",
+        "canvas_usability_rating": 4,
+        "latency_satisfaction": "Satisfied",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 7,
+        "nps_category": "Passive",
+        "renewal_likelihood_pct": 79
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Needs more granular validation rules for international telephone numbers.",
+        "opt_in_product_advisory_council": false,
+        "preferred_contact_method": "None"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_148f8b74",
+        "browser_engine": "Firefox 133.0",
+        "device_category": "Desktop (Linux x86_64)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10060",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-15T06:27:05.164266Z",
+      "completion_time_seconds": 162,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "principal.solutions.architect14@hubspot.com",
+        "job_role": "Principal Solutions Architect",
+        "company_name": "HubSpot Tech",
+        "company_size": "5000+",
+        "geographic_country": "Germany"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Conditional Field Logic Engine",
+        "canvas_usability_rating": 3,
+        "latency_satisfaction": "Neutral",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 6,
+        "nps_category": "Detractor",
+        "renewal_likelihood_pct": 67
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Needs more granular validation rules for international telephone numbers.",
+        "opt_in_product_advisory_council": true,
+        "preferred_contact_method": "Slack Connect"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_fa745761",
+        "browser_engine": "Chrome 131.0",
+        "device_category": "Desktop (Linux x86_64)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10061",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-15T11:20:42.627244Z",
+      "completion_time_seconds": 90,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "director.of.it.infrastructure15@datadog.com",
+        "job_role": "Director of IT Infrastructure",
+        "company_name": "Datadog Enterprise",
+        "company_size": "201-1000",
+        "geographic_country": "United States"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Multi-Step Wizard Progress Flow",
+        "canvas_usability_rating": 4,
+        "latency_satisfaction": "Satisfied",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 8,
+        "nps_category": "Passive",
+        "renewal_likelihood_pct": 98
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Would love to see native support for multi-column layout on mobile viewports.",
+        "opt_in_product_advisory_council": true,
+        "preferred_contact_method": "None"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_697c3923",
+        "browser_engine": "Safari 18.1",
+        "device_category": "Desktop (Linux x86_64)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10062",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-15T17:11:26.973413Z",
+      "completion_time_seconds": 108,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "chief.technology.officer97@atlassian.com",
+        "job_role": "Chief Technology Officer",
+        "company_name": "Atlassian Cloud",
+        "company_size": "51-200",
+        "geographic_country": "Netherlands"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Schema Compiler & JSON Schema Export",
+        "canvas_usability_rating": 4,
+        "latency_satisfaction": "Very Satisfied",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 7,
+        "nps_category": "Passive",
+        "renewal_likelihood_pct": 74
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Needs more granular validation rules for international telephone numbers.",
+        "opt_in_product_advisory_council": false,
+        "preferred_contact_method": "Slack Connect"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_415d174a",
+        "browser_engine": "Safari 18.1",
+        "device_category": "Desktop (macOS)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10063",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-15T23:06:20.675785Z",
+      "completion_time_seconds": 184,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "engineering.manager19@snowflake.com",
+        "job_role": "Engineering Manager",
+        "company_name": "Snowflake Systems",
+        "company_size": "1000-5000",
+        "geographic_country": "Australia"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Schema Compiler & JSON Schema Export",
+        "canvas_usability_rating": 5,
+        "latency_satisfaction": "Satisfied",
+        "used_conditional_logic": false
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 10,
+        "nps_category": "Promoter",
+        "renewal_likelihood_pct": 93
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "The multi-step wizard transition animation feels slick and boosted our checkout conversion by 14%.",
+        "opt_in_product_advisory_council": false,
+        "preferred_contact_method": "Email"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_ffd6f232",
+        "browser_engine": "Firefox 133.0",
+        "device_category": "Desktop (Windows 11)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10064",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-16T01:30:57.411875Z",
+      "completion_time_seconds": 162,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "director.of.it.infrastructure47@crowdstrike.com",
+        "job_role": "Director of IT Infrastructure",
+        "company_name": "CrowdStrike SecOps",
+        "company_size": "1-50",
+        "geographic_country": "France"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Multi-Step Wizard Progress Flow",
+        "canvas_usability_rating": 5,
+        "latency_satisfaction": "Very Satisfied",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 9,
+        "nps_category": "Promoter",
+        "renewal_likelihood_pct": 100
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "The drag-and-drop snapping is smooth and intuitive for our non-technical product marketing team.",
+        "opt_in_product_advisory_council": false,
+        "preferred_contact_method": "Email"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_9b689c88",
+        "browser_engine": "Firefox 133.0",
+        "device_category": "Desktop (macOS)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10065",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-16T09:04:58.115007Z",
+      "completion_time_seconds": 129,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "head.of.product22@okta.com",
+        "job_role": "Head of Product",
+        "company_name": "Okta Identity",
+        "company_size": "1-50",
+        "geographic_country": "Singapore"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Real-Time Webhook Dispatcher",
+        "canvas_usability_rating": 5,
+        "latency_satisfaction": "Very Satisfied",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 9,
+        "nps_category": "Promoter",
+        "renewal_likelihood_pct": 89
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "The conditional branch evaluation is extremely fast and saved our team hours of custom React work.",
+        "opt_in_product_advisory_council": false,
+        "preferred_contact_method": "Slack Connect"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_bf5ae7e6",
+        "browser_engine": "Firefox 133.0",
+        "device_category": "Desktop (macOS)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10066",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-16T12:52:59.158917Z",
+      "completion_time_seconds": 203,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "senior.data.engineer74@hubspot.com",
+        "job_role": "Senior Data Engineer",
+        "company_name": "HubSpot Tech",
+        "company_size": "201-1000",
+        "geographic_country": "United Kingdom"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Multi-Step Wizard Progress Flow",
+        "canvas_usability_rating": 5,
+        "latency_satisfaction": "Satisfied",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 10,
+        "nps_category": "Promoter",
+        "renewal_likelihood_pct": 95
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "The drag-and-drop snapping is smooth and intuitive for our non-technical product marketing team.",
+        "opt_in_product_advisory_council": true,
+        "preferred_contact_method": "Slack Connect"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_f6802cdb",
+        "browser_engine": "Chrome 131.0",
+        "device_category": "Desktop (macOS)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10067",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-16T20:32:28.286963Z",
+      "completion_time_seconds": 122,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "chief.technology.officer56@hubspot.com",
+        "job_role": "Chief Technology Officer",
+        "company_name": "HubSpot Tech",
+        "company_size": "1-50",
+        "geographic_country": "France"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Drag & Drop Form Canvas Builder",
+        "canvas_usability_rating": 5,
+        "latency_satisfaction": "Satisfied",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 10,
+        "nps_category": "Promoter",
+        "renewal_likelihood_pct": 99
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Form submission webhook reliability has been 100% since deployment. Excellent documentation.",
+        "opt_in_product_advisory_council": false,
+        "preferred_contact_method": "None"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_618ae305",
+        "browser_engine": "Safari 18.1",
+        "device_category": "Desktop (Windows 11)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10068",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-16T23:31:21.179275Z",
+      "completion_time_seconds": 124,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "engineering.manager88@shopify.com",
+        "job_role": "Engineering Manager",
+        "company_name": "Shopify Core Platform",
+        "company_size": "51-200",
+        "geographic_country": "Germany"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Role-Based Field Permissions",
+        "canvas_usability_rating": 5,
+        "latency_satisfaction": "Satisfied",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 9,
+        "nps_category": "Promoter",
+        "renewal_likelihood_pct": 98
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "The conditional branch evaluation is extremely fast and saved our team hours of custom React work.",
+        "opt_in_product_advisory_council": true,
+        "preferred_contact_method": "Email"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_f23e323d",
+        "browser_engine": "Chrome 131.0",
+        "device_category": "Desktop (Windows 11)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10069",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-17T08:29:02.820342Z",
+      "completion_time_seconds": 94,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "engineering.manager59@snowflake.com",
+        "job_role": "Engineering Manager",
+        "company_name": "Snowflake Systems",
+        "company_size": "1000-5000",
+        "geographic_country": "Australia"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Role-Based Field Permissions",
+        "canvas_usability_rating": 4,
+        "latency_satisfaction": "Neutral",
+        "used_conditional_logic": false
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 7,
+        "nps_category": "Passive",
+        "renewal_likelihood_pct": 78
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Needs more granular validation rules for international telephone numbers.",
+        "opt_in_product_advisory_council": true,
+        "preferred_contact_method": "Slack Connect"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_a7a8f636",
+        "browser_engine": "Chrome 131.0",
+        "device_category": "Desktop (Windows 11)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10070",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-17T12:30:03.757085Z",
+      "completion_time_seconds": 136,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "senior.data.engineer66@palantir.com",
+        "job_role": "Senior Data Engineer",
+        "company_name": "Palantir Foundry",
+        "company_size": "1000-5000",
+        "geographic_country": "Canada"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Multi-Step Wizard Progress Flow",
+        "canvas_usability_rating": 4,
+        "latency_satisfaction": "Very Satisfied",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 7,
+        "nps_category": "Passive",
+        "renewal_likelihood_pct": 77
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Needs more granular validation rules for international telephone numbers.",
+        "opt_in_product_advisory_council": false,
+        "preferred_contact_method": "Email"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_65ec7acd",
+        "browser_engine": "Firefox 133.0",
+        "device_category": "Desktop (macOS)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10071",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-17T19:22:33.624538Z",
+      "completion_time_seconds": 181,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "devops.architect91@okta.com",
+        "job_role": "DevOps Architect",
+        "company_name": "Okta Identity",
+        "company_size": "5000+",
+        "geographic_country": "United States"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Drag & Drop Form Canvas Builder",
+        "canvas_usability_rating": 4,
+        "latency_satisfaction": "Satisfied",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 7,
+        "nps_category": "Passive",
+        "renewal_likelihood_pct": 64
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "The drag-and-drop snapping is smooth and intuitive for our non-technical product marketing team.",
+        "opt_in_product_advisory_council": true,
+        "preferred_contact_method": "Email"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_d46ef104",
+        "browser_engine": "Safari 18.1",
+        "device_category": "Desktop (macOS)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10072",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-17T23:23:12.818493Z",
+      "completion_time_seconds": 124,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "head.of.product10@atlassian.com",
+        "job_role": "Head of Product",
+        "company_name": "Atlassian Cloud",
+        "company_size": "201-1000",
+        "geographic_country": "United Kingdom"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Conditional Field Logic Engine",
+        "canvas_usability_rating": 4,
+        "latency_satisfaction": "Neutral",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 8,
+        "nps_category": "Passive",
+        "renewal_likelihood_pct": 90
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "The conditional branch evaluation is extremely fast and saved our team hours of custom React work.",
+        "opt_in_product_advisory_council": true,
+        "preferred_contact_method": "Email"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_03cde2e3",
+        "browser_engine": "Firefox 133.0",
+        "device_category": "Desktop (macOS)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10073",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-18T04:53:47.495026Z",
+      "completion_time_seconds": 69,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "staff.software.engineer63@snowflake.com",
+        "job_role": "Staff Software Engineer",
+        "company_name": "Snowflake Systems",
+        "company_size": "5000+",
+        "geographic_country": "Germany"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Role-Based Field Permissions",
+        "canvas_usability_rating": 4,
+        "latency_satisfaction": "Very Satisfied",
+        "used_conditional_logic": false
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 7,
+        "nps_category": "Passive",
+        "renewal_likelihood_pct": 74
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "The drag-and-drop snapping is smooth and intuitive for our non-technical product marketing team.",
+        "opt_in_product_advisory_council": false,
+        "preferred_contact_method": "None"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_97fa7f04",
+        "browser_engine": "Chrome 131.0",
+        "device_category": "Desktop (Windows 11)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10074",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-18T10:03:53.895205Z",
+      "completion_time_seconds": 76,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "engineering.manager68@twilio.com",
+        "job_role": "Engineering Manager",
+        "company_name": "Twilio Communications",
+        "company_size": "1-50",
+        "geographic_country": "United States"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Real-Time Webhook Dispatcher",
+        "canvas_usability_rating": 5,
+        "latency_satisfaction": "Satisfied",
+        "used_conditional_logic": false
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 9,
+        "nps_category": "Promoter",
+        "renewal_likelihood_pct": 88
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "The multi-step wizard transition animation feels slick and boosted our checkout conversion by 14%.",
+        "opt_in_product_advisory_council": false,
+        "preferred_contact_method": "Email"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_e63658c9",
+        "browser_engine": "Chrome 131.0",
+        "device_category": "Desktop (Windows 11)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10075",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-18T15:58:20.495828Z",
+      "completion_time_seconds": 81,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "engineering.manager51@crowdstrike.com",
+        "job_role": "Engineering Manager",
+        "company_name": "CrowdStrike SecOps",
+        "company_size": "1000-5000",
+        "geographic_country": "Singapore"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Real-Time Webhook Dispatcher",
+        "canvas_usability_rating": 4,
+        "latency_satisfaction": "Neutral",
+        "used_conditional_logic": false
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 7,
+        "nps_category": "Passive",
+        "renewal_likelihood_pct": 63
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "The drag-and-drop snapping is smooth and intuitive for our non-technical product marketing team.",
+        "opt_in_product_advisory_council": true,
+        "preferred_contact_method": "None"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_a6a27967",
+        "browser_engine": "Safari 18.1",
+        "device_category": "Desktop (Linux x86_64)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10076",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-18T22:28:31.512112Z",
+      "completion_time_seconds": 175,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "devops.architect53@airbnb.com",
+        "job_role": "DevOps Architect",
+        "company_name": "Airbnb Infra",
+        "company_size": "1000-5000",
+        "geographic_country": "France"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Real-Time Webhook Dispatcher",
+        "canvas_usability_rating": 5,
+        "latency_satisfaction": "Neutral",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 9,
+        "nps_category": "Promoter",
+        "renewal_likelihood_pct": 95
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "The multi-step wizard transition animation feels slick and boosted our checkout conversion by 14%.",
+        "opt_in_product_advisory_council": false,
+        "preferred_contact_method": "None"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_4140752c",
+        "browser_engine": "Firefox 133.0",
+        "device_category": "Desktop (macOS)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10077",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-19T03:16:42.967338Z",
+      "completion_time_seconds": 186,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "vp.of.engineering65@stripe.com",
+        "job_role": "VP of Engineering",
+        "company_name": "Stripe Fintech Labs",
+        "company_size": "1-50",
+        "geographic_country": "Australia"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Conditional Field Logic Engine",
+        "canvas_usability_rating": 4,
+        "latency_satisfaction": "Neutral",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 7,
+        "nps_category": "Passive",
+        "renewal_likelihood_pct": 78
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Great developer ergonomics. JSON Schema validation matches our OpenAPI specification perfectly.",
+        "opt_in_product_advisory_council": false,
+        "preferred_contact_method": "None"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_1f4a8ca1",
+        "browser_engine": "Firefox 133.0",
+        "device_category": "Desktop (Windows 11)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10078",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-19T09:30:25.447506Z",
+      "completion_time_seconds": 173,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "staff.software.engineer86@twilio.com",
+        "job_role": "Staff Software Engineer",
+        "company_name": "Twilio Communications",
+        "company_size": "201-1000",
+        "geographic_country": "Australia"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Drag & Drop Form Canvas Builder",
+        "canvas_usability_rating": 5,
+        "latency_satisfaction": "Neutral",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 10,
+        "nps_category": "Promoter",
+        "renewal_likelihood_pct": 89
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Needs more granular validation rules for international telephone numbers.",
+        "opt_in_product_advisory_council": false,
+        "preferred_contact_method": "Email"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_d8e7012f",
+        "browser_engine": "Chrome 131.0",
+        "device_category": "Desktop (Windows 11)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10079",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-19T14:53:49.042797Z",
+      "completion_time_seconds": 159,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "director.of.it.infrastructure38@atlassian.com",
+        "job_role": "Director of IT Infrastructure",
+        "company_name": "Atlassian Cloud",
+        "company_size": "1000-5000",
+        "geographic_country": "United States"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Schema Compiler & JSON Schema Export",
+        "canvas_usability_rating": 4,
+        "latency_satisfaction": "Neutral",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 7,
+        "nps_category": "Passive",
+        "renewal_likelihood_pct": 60
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Would love to see native support for multi-column layout on mobile viewports.",
+        "opt_in_product_advisory_council": false,
+        "preferred_contact_method": "None"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_c32d4526",
+        "browser_engine": "Firefox 133.0",
+        "device_category": "Desktop (Windows 11)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10080",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-19T18:28:08.368827Z",
+      "completion_time_seconds": 111,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "chief.technology.officer28@stripe.com",
+        "job_role": "Chief Technology Officer",
+        "company_name": "Stripe Fintech Labs",
+        "company_size": "1-50",
+        "geographic_country": "Germany"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Role-Based Field Permissions",
+        "canvas_usability_rating": 5,
+        "latency_satisfaction": "Neutral",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 10,
+        "nps_category": "Promoter",
+        "renewal_likelihood_pct": 97
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "The multi-step wizard transition animation feels slick and boosted our checkout conversion by 14%.",
+        "opt_in_product_advisory_council": false,
+        "preferred_contact_method": "Slack Connect"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_284bf962",
+        "browser_engine": "Firefox 133.0",
+        "device_category": "Desktop (Windows 11)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10081",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-20T01:24:51.207387Z",
+      "completion_time_seconds": 210,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "staff.software.engineer30@snowflake.com",
+        "job_role": "Staff Software Engineer",
+        "company_name": "Snowflake Systems",
+        "company_size": "5000+",
+        "geographic_country": "United States"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Role-Based Field Permissions",
+        "canvas_usability_rating": 5,
+        "latency_satisfaction": "Very Satisfied",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 9,
+        "nps_category": "Promoter",
+        "renewal_likelihood_pct": 99
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Needs more granular validation rules for international telephone numbers.",
+        "opt_in_product_advisory_council": false,
+        "preferred_contact_method": "Slack Connect"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_9b69554d",
+        "browser_engine": "Firefox 133.0",
+        "device_category": "Desktop (Windows 11)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10082",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-20T05:09:55.262495Z",
+      "completion_time_seconds": 196,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "chief.technology.officer46@stripe.com",
+        "job_role": "Chief Technology Officer",
+        "company_name": "Stripe Fintech Labs",
+        "company_size": "5000+",
+        "geographic_country": "Netherlands"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Schema Compiler & JSON Schema Export",
+        "canvas_usability_rating": 4,
+        "latency_satisfaction": "Neutral",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 7,
+        "nps_category": "Passive",
+        "renewal_likelihood_pct": 61
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Would love to see native support for multi-column layout on mobile viewports.",
+        "opt_in_product_advisory_council": false,
+        "preferred_contact_method": "None"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_0e0630cd",
+        "browser_engine": "Chrome 131.0",
+        "device_category": "Desktop (macOS)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10083",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-20T10:46:31.927843Z",
+      "completion_time_seconds": 119,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "director.of.it.infrastructure51@twilio.com",
+        "job_role": "Director of IT Infrastructure",
+        "company_name": "Twilio Communications",
+        "company_size": "1-50",
+        "geographic_country": "United States"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Real-Time Webhook Dispatcher",
+        "canvas_usability_rating": 5,
+        "latency_satisfaction": "Neutral",
+        "used_conditional_logic": false
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 10,
+        "nps_category": "Promoter",
+        "renewal_likelihood_pct": 90
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Would love to see native support for multi-column layout on mobile viewports.",
+        "opt_in_product_advisory_council": false,
+        "preferred_contact_method": "None"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_b423ccde",
+        "browser_engine": "Chrome 131.0",
+        "device_category": "Desktop (Linux x86_64)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10084",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-20T17:16:44.478890Z",
+      "completion_time_seconds": 155,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "staff.software.engineer12@airbnb.com",
+        "job_role": "Staff Software Engineer",
+        "company_name": "Airbnb Infra",
+        "company_size": "1000-5000",
+        "geographic_country": "Germany"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Multi-Step Wizard Progress Flow",
+        "canvas_usability_rating": 4,
+        "latency_satisfaction": "Neutral",
+        "used_conditional_logic": false
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 7,
+        "nps_category": "Passive",
+        "renewal_likelihood_pct": 78
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "The multi-step wizard transition animation feels slick and boosted our checkout conversion by 14%.",
+        "opt_in_product_advisory_council": false,
+        "preferred_contact_method": "Slack Connect"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_1d7c0098",
+        "browser_engine": "Firefox 133.0",
+        "device_category": "Desktop (macOS)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10085",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-21T00:22:05.443662Z",
+      "completion_time_seconds": 108,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "principal.solutions.architect56@crowdstrike.com",
+        "job_role": "Principal Solutions Architect",
+        "company_name": "CrowdStrike SecOps",
+        "company_size": "1-50",
+        "geographic_country": "France"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Drag & Drop Form Canvas Builder",
+        "canvas_usability_rating": 5,
+        "latency_satisfaction": "Very Satisfied",
+        "used_conditional_logic": false
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 10,
+        "nps_category": "Promoter",
+        "renewal_likelihood_pct": 97
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Great developer ergonomics. JSON Schema validation matches our OpenAPI specification perfectly.",
+        "opt_in_product_advisory_council": true,
+        "preferred_contact_method": "Slack Connect"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_dedab027",
+        "browser_engine": "Firefox 133.0",
+        "device_category": "Desktop (Linux x86_64)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10086",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-21T03:25:26.766467Z",
+      "completion_time_seconds": 150,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "vp.of.engineering91@hubspot.com",
+        "job_role": "VP of Engineering",
+        "company_name": "HubSpot Tech",
+        "company_size": "1-50",
+        "geographic_country": "Canada"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Multi-Step Wizard Progress Flow",
+        "canvas_usability_rating": 5,
+        "latency_satisfaction": "Satisfied",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 10,
+        "nps_category": "Promoter",
+        "renewal_likelihood_pct": 92
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "The conditional branch evaluation is extremely fast and saved our team hours of custom React work.",
+        "opt_in_product_advisory_council": true,
+        "preferred_contact_method": "Slack Connect"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_328067a1",
+        "browser_engine": "Chrome 131.0",
+        "device_category": "Desktop (Linux x86_64)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10087",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-21T08:11:46.291838Z",
+      "completion_time_seconds": 84,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "principal.solutions.architect82@brex.com",
+        "job_role": "Principal Solutions Architect",
+        "company_name": "Brex Financial",
+        "company_size": "5000+",
+        "geographic_country": "Netherlands"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Role-Based Field Permissions",
+        "canvas_usability_rating": 4,
+        "latency_satisfaction": "Neutral",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 7,
+        "nps_category": "Passive",
+        "renewal_likelihood_pct": 80
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Form submission webhook reliability has been 100% since deployment. Excellent documentation.",
+        "opt_in_product_advisory_council": true,
+        "preferred_contact_method": "Slack Connect"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_117b355b",
+        "browser_engine": "Firefox 133.0",
+        "device_category": "Desktop (Windows 11)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10088",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-21T15:33:44.647085Z",
+      "completion_time_seconds": 135,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "senior.data.engineer19@hubspot.com",
+        "job_role": "Senior Data Engineer",
+        "company_name": "HubSpot Tech",
+        "company_size": "201-1000",
+        "geographic_country": "Netherlands"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Real-Time Webhook Dispatcher",
+        "canvas_usability_rating": 5,
+        "latency_satisfaction": "Very Satisfied",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 9,
+        "nps_category": "Promoter",
+        "renewal_likelihood_pct": 96
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "The drag-and-drop snapping is smooth and intuitive for our non-technical product marketing team.",
+        "opt_in_product_advisory_council": false,
+        "preferred_contact_method": "Email"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_a508dc95",
+        "browser_engine": "Chrome 131.0",
+        "device_category": "Desktop (Linux x86_64)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10089",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-21T20:55:00.880654Z",
+      "completion_time_seconds": 163,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "engineering.manager15@crowdstrike.com",
+        "job_role": "Engineering Manager",
+        "company_name": "CrowdStrike SecOps",
+        "company_size": "1000-5000",
+        "geographic_country": "Canada"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Multi-Step Wizard Progress Flow",
+        "canvas_usability_rating": 5,
+        "latency_satisfaction": "Neutral",
+        "used_conditional_logic": false
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 9,
+        "nps_category": "Promoter",
+        "renewal_likelihood_pct": 89
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "The conditional branch evaluation is extremely fast and saved our team hours of custom React work.",
+        "opt_in_product_advisory_council": false,
+        "preferred_contact_method": "Email"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_cf9b8558",
+        "browser_engine": "Firefox 133.0",
+        "device_category": "Desktop (Linux x86_64)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10090",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-22T00:25:43.981014Z",
+      "completion_time_seconds": 109,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "principal.solutions.architect77@brex.com",
+        "job_role": "Principal Solutions Architect",
+        "company_name": "Brex Financial",
+        "company_size": "5000+",
+        "geographic_country": "United Kingdom"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Multi-Step Wizard Progress Flow",
+        "canvas_usability_rating": 4,
+        "latency_satisfaction": "Satisfied",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 7,
+        "nps_category": "Passive",
+        "renewal_likelihood_pct": 72
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "The multi-step wizard transition animation feels slick and boosted our checkout conversion by 14%.",
+        "opt_in_product_advisory_council": false,
+        "preferred_contact_method": "None"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_990f0c5b",
+        "browser_engine": "Chrome 131.0",
+        "device_category": "Desktop (Linux x86_64)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10091",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-22T08:07:28.167212Z",
+      "completion_time_seconds": 81,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "engineering.manager59@okta.com",
+        "job_role": "Engineering Manager",
+        "company_name": "Okta Identity",
+        "company_size": "201-1000",
+        "geographic_country": "Singapore"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Role-Based Field Permissions",
+        "canvas_usability_rating": 4,
+        "latency_satisfaction": "Neutral",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 8,
+        "nps_category": "Passive",
+        "renewal_likelihood_pct": 95
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "The conditional branch evaluation is extremely fast and saved our team hours of custom React work.",
+        "opt_in_product_advisory_council": true,
+        "preferred_contact_method": "Slack Connect"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_4f6b58c8",
+        "browser_engine": "Safari 18.1",
+        "device_category": "Desktop (Linux x86_64)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10092",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-22T13:40:56.377603Z",
+      "completion_time_seconds": 98,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "vp.of.engineering81@twilio.com",
+        "job_role": "VP of Engineering",
+        "company_name": "Twilio Communications",
+        "company_size": "1000-5000",
+        "geographic_country": "Australia"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Conditional Field Logic Engine",
+        "canvas_usability_rating": 5,
+        "latency_satisfaction": "Neutral",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 9,
+        "nps_category": "Promoter",
+        "renewal_likelihood_pct": 98
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Great developer ergonomics. JSON Schema validation matches our OpenAPI specification perfectly.",
+        "opt_in_product_advisory_council": false,
+        "preferred_contact_method": "Email"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_5cd33369",
+        "browser_engine": "Firefox 133.0",
+        "device_category": "Desktop (macOS)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10093",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-22T20:18:34.417163Z",
+      "completion_time_seconds": 152,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "principal.solutions.architect38@palantir.com",
+        "job_role": "Principal Solutions Architect",
+        "company_name": "Palantir Foundry",
+        "company_size": "51-200",
+        "geographic_country": "United Kingdom"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Drag & Drop Form Canvas Builder",
+        "canvas_usability_rating": 5,
+        "latency_satisfaction": "Satisfied",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 10,
+        "nps_category": "Promoter",
+        "renewal_likelihood_pct": 86
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Needs more granular validation rules for international telephone numbers.",
+        "opt_in_product_advisory_council": false,
+        "preferred_contact_method": "None"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_218c6e1c",
+        "browser_engine": "Safari 18.1",
+        "device_category": "Desktop (Windows 11)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10094",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-22T22:42:05.708769Z",
+      "completion_time_seconds": 111,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "head.of.product66@crowdstrike.com",
+        "job_role": "Head of Product",
+        "company_name": "CrowdStrike SecOps",
+        "company_size": "1-50",
+        "geographic_country": "France"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Multi-Step Wizard Progress Flow",
+        "canvas_usability_rating": 5,
+        "latency_satisfaction": "Neutral",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 10,
+        "nps_category": "Promoter",
+        "renewal_likelihood_pct": 99
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Great developer ergonomics. JSON Schema validation matches our OpenAPI specification perfectly.",
+        "opt_in_product_advisory_council": false,
+        "preferred_contact_method": "None"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_c8a723e9",
+        "browser_engine": "Firefox 133.0",
+        "device_category": "Desktop (macOS)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10095",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-23T05:40:57.516542Z",
+      "completion_time_seconds": 144,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "principal.solutions.architect57@palantir.com",
+        "job_role": "Principal Solutions Architect",
+        "company_name": "Palantir Foundry",
+        "company_size": "5000+",
+        "geographic_country": "Netherlands"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Real-Time Webhook Dispatcher",
+        "canvas_usability_rating": 3,
+        "latency_satisfaction": "Satisfied",
+        "used_conditional_logic": false
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 6,
+        "nps_category": "Detractor",
+        "renewal_likelihood_pct": 76
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Great developer ergonomics. JSON Schema validation matches our OpenAPI specification perfectly.",
+        "opt_in_product_advisory_council": false,
+        "preferred_contact_method": "Email"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_d11fc8c0",
+        "browser_engine": "Chrome 131.0",
+        "device_category": "Desktop (Linux x86_64)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10096",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-23T09:38:23.115426Z",
+      "completion_time_seconds": 129,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "principal.solutions.architect80@shopify.com",
+        "job_role": "Principal Solutions Architect",
+        "company_name": "Shopify Core Platform",
+        "company_size": "1-50",
+        "geographic_country": "Germany"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Multi-Step Wizard Progress Flow",
+        "canvas_usability_rating": 4,
+        "latency_satisfaction": "Very Satisfied",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 7,
+        "nps_category": "Passive",
+        "renewal_likelihood_pct": 68
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "The multi-step wizard transition animation feels slick and boosted our checkout conversion by 14%.",
+        "opt_in_product_advisory_council": true,
+        "preferred_contact_method": "Slack Connect"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_177a8a5f",
+        "browser_engine": "Chrome 131.0",
+        "device_category": "Desktop (Windows 11)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10097",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-23T18:03:00.202023Z",
+      "completion_time_seconds": 71,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "chief.technology.officer57@hubspot.com",
+        "job_role": "Chief Technology Officer",
+        "company_name": "HubSpot Tech",
+        "company_size": "51-200",
+        "geographic_country": "France"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Drag & Drop Form Canvas Builder",
+        "canvas_usability_rating": 4,
+        "latency_satisfaction": "Satisfied",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 8,
+        "nps_category": "Passive",
+        "renewal_likelihood_pct": 85
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Form submission webhook reliability has been 100% since deployment. Excellent documentation.",
+        "opt_in_product_advisory_council": true,
+        "preferred_contact_method": "None"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_a663d2cd",
+        "browser_engine": "Firefox 133.0",
+        "device_category": "Desktop (macOS)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10098",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-23T20:38:11.898212Z",
+      "completion_time_seconds": 138,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "principal.solutions.architect27@crowdstrike.com",
+        "job_role": "Principal Solutions Architect",
+        "company_name": "CrowdStrike SecOps",
+        "company_size": "1000-5000",
+        "geographic_country": "Netherlands"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Schema Compiler & JSON Schema Export",
+        "canvas_usability_rating": 5,
+        "latency_satisfaction": "Very Satisfied",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 10,
+        "nps_category": "Promoter",
+        "renewal_likelihood_pct": 85
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Form submission webhook reliability has been 100% since deployment. Excellent documentation.",
+        "opt_in_product_advisory_council": true,
+        "preferred_contact_method": "Email"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_8c7e6f42",
+        "browser_engine": "Safari 18.1",
+        "device_category": "Desktop (Linux x86_64)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10099",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-24T03:39:29.911943Z",
+      "completion_time_seconds": 93,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "devops.architect25@twilio.com",
+        "job_role": "DevOps Architect",
+        "company_name": "Twilio Communications",
+        "company_size": "1-50",
+        "geographic_country": "Canada"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Real-Time Webhook Dispatcher",
+        "canvas_usability_rating": 5,
+        "latency_satisfaction": "Neutral",
+        "used_conditional_logic": false
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 10,
+        "nps_category": "Promoter",
+        "renewal_likelihood_pct": 87
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "The conditional branch evaluation is extremely fast and saved our team hours of custom React work.",
+        "opt_in_product_advisory_council": false,
+        "preferred_contact_method": "None"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_893ad232",
+        "browser_engine": "Chrome 131.0",
+        "device_category": "Desktop (Linux x86_64)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10100",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-24T09:06:35.875252Z",
+      "completion_time_seconds": 126,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "director.of.it.infrastructure10@airbnb.com",
+        "job_role": "Director of IT Infrastructure",
+        "company_name": "Airbnb Infra",
+        "company_size": "5000+",
+        "geographic_country": "Australia"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Conditional Field Logic Engine",
+        "canvas_usability_rating": 5,
+        "latency_satisfaction": "Neutral",
+        "used_conditional_logic": false
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 9,
+        "nps_category": "Promoter",
+        "renewal_likelihood_pct": 90
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Needs more granular validation rules for international telephone numbers.",
+        "opt_in_product_advisory_council": true,
+        "preferred_contact_method": "None"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_f982f4e0",
+        "browser_engine": "Firefox 133.0",
+        "device_category": "Desktop (macOS)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10101",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-24T16:19:05.787639Z",
+      "completion_time_seconds": 204,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "engineering.manager12@hubspot.com",
+        "job_role": "Engineering Manager",
+        "company_name": "HubSpot Tech",
+        "company_size": "1000-5000",
+        "geographic_country": "Netherlands"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Drag & Drop Form Canvas Builder",
+        "canvas_usability_rating": 5,
+        "latency_satisfaction": "Neutral",
+        "used_conditional_logic": false
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 9,
+        "nps_category": "Promoter",
+        "renewal_likelihood_pct": 96
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Form submission webhook reliability has been 100% since deployment. Excellent documentation.",
+        "opt_in_product_advisory_council": true,
+        "preferred_contact_method": "Slack Connect"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_c9dc72b8",
+        "browser_engine": "Chrome 131.0",
+        "device_category": "Desktop (Windows 11)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10102",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-24T19:02:25.407978Z",
+      "completion_time_seconds": 91,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "senior.data.engineer15@snowflake.com",
+        "job_role": "Senior Data Engineer",
+        "company_name": "Snowflake Systems",
+        "company_size": "201-1000",
+        "geographic_country": "Australia"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Role-Based Field Permissions",
+        "canvas_usability_rating": 5,
+        "latency_satisfaction": "Very Satisfied",
+        "used_conditional_logic": false
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 10,
+        "nps_category": "Promoter",
+        "renewal_likelihood_pct": 100
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Needs more granular validation rules for international telephone numbers.",
+        "opt_in_product_advisory_council": true,
+        "preferred_contact_method": "Email"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_10275b53",
+        "browser_engine": "Safari 18.1",
+        "device_category": "Desktop (Windows 11)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10103",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-24T23:44:39.252414Z",
+      "completion_time_seconds": 116,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "devops.architect50@datadog.com",
+        "job_role": "DevOps Architect",
+        "company_name": "Datadog Enterprise",
+        "company_size": "201-1000",
+        "geographic_country": "France"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Schema Compiler & JSON Schema Export",
+        "canvas_usability_rating": 4,
+        "latency_satisfaction": "Satisfied",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 7,
+        "nps_category": "Passive",
+        "renewal_likelihood_pct": 61
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "The drag-and-drop snapping is smooth and intuitive for our non-technical product marketing team.",
+        "opt_in_product_advisory_council": true,
+        "preferred_contact_method": "Slack Connect"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_5b62a8df",
+        "browser_engine": "Chrome 131.0",
+        "device_category": "Desktop (Linux x86_64)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10104",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-25T06:23:40.222597Z",
+      "completion_time_seconds": 96,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "chief.technology.officer66@airbnb.com",
+        "job_role": "Chief Technology Officer",
+        "company_name": "Airbnb Infra",
+        "company_size": "1000-5000",
+        "geographic_country": "Australia"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Conditional Field Logic Engine",
+        "canvas_usability_rating": 5,
+        "latency_satisfaction": "Satisfied",
+        "used_conditional_logic": false
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 10,
+        "nps_category": "Promoter",
+        "renewal_likelihood_pct": 96
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "The drag-and-drop snapping is smooth and intuitive for our non-technical product marketing team.",
+        "opt_in_product_advisory_council": false,
+        "preferred_contact_method": "Email"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_ba220065",
+        "browser_engine": "Firefox 133.0",
+        "device_category": "Desktop (macOS)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10105",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-25T12:16:45.724414Z",
+      "completion_time_seconds": 111,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "senior.data.engineer20@stripe.com",
+        "job_role": "Senior Data Engineer",
+        "company_name": "Stripe Fintech Labs",
+        "company_size": "201-1000",
+        "geographic_country": "Singapore"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Multi-Step Wizard Progress Flow",
+        "canvas_usability_rating": 5,
+        "latency_satisfaction": "Satisfied",
+        "used_conditional_logic": false
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 9,
+        "nps_category": "Promoter",
+        "renewal_likelihood_pct": 90
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Needs more granular validation rules for international telephone numbers.",
+        "opt_in_product_advisory_council": false,
+        "preferred_contact_method": "Slack Connect"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_727716ec",
+        "browser_engine": "Chrome 131.0",
+        "device_category": "Desktop (Linux x86_64)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10106",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-25T19:29:35.321938Z",
+      "completion_time_seconds": 155,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "chief.technology.officer91@twilio.com",
+        "job_role": "Chief Technology Officer",
+        "company_name": "Twilio Communications",
+        "company_size": "1-50",
+        "geographic_country": "Germany"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Role-Based Field Permissions",
+        "canvas_usability_rating": 5,
+        "latency_satisfaction": "Neutral",
+        "used_conditional_logic": false
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 9,
+        "nps_category": "Promoter",
+        "renewal_likelihood_pct": 96
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Great developer ergonomics. JSON Schema validation matches our OpenAPI specification perfectly.",
+        "opt_in_product_advisory_council": true,
+        "preferred_contact_method": "Email"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_248d31ec",
+        "browser_engine": "Safari 18.1",
+        "device_category": "Desktop (Linux x86_64)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10107",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-26T00:38:49.620055Z",
+      "completion_time_seconds": 73,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "devops.architect56@okta.com",
+        "job_role": "DevOps Architect",
+        "company_name": "Okta Identity",
+        "company_size": "201-1000",
+        "geographic_country": "France"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Schema Compiler & JSON Schema Export",
+        "canvas_usability_rating": 4,
+        "latency_satisfaction": "Very Satisfied",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 7,
+        "nps_category": "Passive",
+        "renewal_likelihood_pct": 81
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "The multi-step wizard transition animation feels slick and boosted our checkout conversion by 14%.",
+        "opt_in_product_advisory_council": false,
+        "preferred_contact_method": "Slack Connect"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_71a6014c",
+        "browser_engine": "Chrome 131.0",
+        "device_category": "Desktop (Linux x86_64)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10108",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-26T03:38:13.239314Z",
+      "completion_time_seconds": 158,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "director.of.it.infrastructure24@palantir.com",
+        "job_role": "Director of IT Infrastructure",
+        "company_name": "Palantir Foundry",
+        "company_size": "1-50",
+        "geographic_country": "United Kingdom"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Real-Time Webhook Dispatcher",
+        "canvas_usability_rating": 4,
+        "latency_satisfaction": "Neutral",
+        "used_conditional_logic": false
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 8,
+        "nps_category": "Passive",
+        "renewal_likelihood_pct": 88
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Form submission webhook reliability has been 100% since deployment. Excellent documentation.",
+        "opt_in_product_advisory_council": false,
+        "preferred_contact_method": "None"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_723ef466",
+        "browser_engine": "Chrome 131.0",
+        "device_category": "Desktop (Linux x86_64)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10109",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-26T09:42:49.499363Z",
+      "completion_time_seconds": 190,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "head.of.product67@stripe.com",
+        "job_role": "Head of Product",
+        "company_name": "Stripe Fintech Labs",
+        "company_size": "51-200",
+        "geographic_country": "Netherlands"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Drag & Drop Form Canvas Builder",
+        "canvas_usability_rating": 4,
+        "latency_satisfaction": "Neutral",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 8,
+        "nps_category": "Passive",
+        "renewal_likelihood_pct": 96
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Needs more granular validation rules for international telephone numbers.",
+        "opt_in_product_advisory_council": true,
+        "preferred_contact_method": "None"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_8acbbe09",
+        "browser_engine": "Firefox 133.0",
+        "device_category": "Desktop (Windows 11)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10110",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-26T17:25:13.123193Z",
+      "completion_time_seconds": 109,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "engineering.manager25@palantir.com",
+        "job_role": "Engineering Manager",
+        "company_name": "Palantir Foundry",
+        "company_size": "51-200",
+        "geographic_country": "United Kingdom"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Conditional Field Logic Engine",
+        "canvas_usability_rating": 5,
+        "latency_satisfaction": "Satisfied",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 10,
+        "nps_category": "Promoter",
+        "renewal_likelihood_pct": 96
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Great developer ergonomics. JSON Schema validation matches our OpenAPI specification perfectly.",
+        "opt_in_product_advisory_council": false,
+        "preferred_contact_method": "Slack Connect"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_cdbcc653",
+        "browser_engine": "Safari 18.1",
+        "device_category": "Desktop (macOS)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10111",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-26T21:59:11.755011Z",
+      "completion_time_seconds": 87,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "chief.technology.officer71@crowdstrike.com",
+        "job_role": "Chief Technology Officer",
+        "company_name": "CrowdStrike SecOps",
+        "company_size": "5000+",
+        "geographic_country": "France"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Real-Time Webhook Dispatcher",
+        "canvas_usability_rating": 4,
+        "latency_satisfaction": "Neutral",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 7,
+        "nps_category": "Passive",
+        "renewal_likelihood_pct": 64
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Form submission webhook reliability has been 100% since deployment. Excellent documentation.",
+        "opt_in_product_advisory_council": true,
+        "preferred_contact_method": "Slack Connect"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_7740d831",
+        "browser_engine": "Safari 18.1",
+        "device_category": "Desktop (Linux x86_64)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10112",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-27T02:26:36.987521Z",
+      "completion_time_seconds": 206,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "head.of.product65@snowflake.com",
+        "job_role": "Head of Product",
+        "company_name": "Snowflake Systems",
+        "company_size": "5000+",
+        "geographic_country": "United States"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Drag & Drop Form Canvas Builder",
+        "canvas_usability_rating": 5,
+        "latency_satisfaction": "Neutral",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 9,
+        "nps_category": "Promoter",
+        "renewal_likelihood_pct": 94
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Would love to see native support for multi-column layout on mobile viewports.",
+        "opt_in_product_advisory_council": true,
+        "preferred_contact_method": "Slack Connect"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_ef4afa88",
+        "browser_engine": "Safari 18.1",
+        "device_category": "Desktop (macOS)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10113",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-27T07:56:58.164076Z",
+      "completion_time_seconds": 197,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "vp.of.engineering35@twilio.com",
+        "job_role": "VP of Engineering",
+        "company_name": "Twilio Communications",
+        "company_size": "5000+",
+        "geographic_country": "Singapore"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Conditional Field Logic Engine",
+        "canvas_usability_rating": 5,
+        "latency_satisfaction": "Neutral",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 10,
+        "nps_category": "Promoter",
+        "renewal_likelihood_pct": 87
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Great developer ergonomics. JSON Schema validation matches our OpenAPI specification perfectly.",
+        "opt_in_product_advisory_council": true,
+        "preferred_contact_method": "None"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_f10d27c8",
+        "browser_engine": "Safari 18.1",
+        "device_category": "Desktop (macOS)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10114",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-27T12:46:03.656748Z",
+      "completion_time_seconds": 151,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "staff.software.engineer20@datadog.com",
+        "job_role": "Staff Software Engineer",
+        "company_name": "Datadog Enterprise",
+        "company_size": "1-50",
+        "geographic_country": "Singapore"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Role-Based Field Permissions",
+        "canvas_usability_rating": 5,
+        "latency_satisfaction": "Very Satisfied",
+        "used_conditional_logic": false
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 10,
+        "nps_category": "Promoter",
+        "renewal_likelihood_pct": 85
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "The multi-step wizard transition animation feels slick and boosted our checkout conversion by 14%.",
+        "opt_in_product_advisory_council": false,
+        "preferred_contact_method": "None"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_f4e7069a",
+        "browser_engine": "Firefox 133.0",
+        "device_category": "Desktop (Windows 11)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10115",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-27T18:33:18.085866Z",
+      "completion_time_seconds": 168,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "vp.of.engineering17@crowdstrike.com",
+        "job_role": "VP of Engineering",
+        "company_name": "CrowdStrike SecOps",
+        "company_size": "51-200",
+        "geographic_country": "Netherlands"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Real-Time Webhook Dispatcher",
+        "canvas_usability_rating": 4,
+        "latency_satisfaction": "Satisfied",
+        "used_conditional_logic": false
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 8,
+        "nps_category": "Passive",
+        "renewal_likelihood_pct": 91
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Form submission webhook reliability has been 100% since deployment. Excellent documentation.",
+        "opt_in_product_advisory_council": true,
+        "preferred_contact_method": "Slack Connect"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_dc8a4922",
+        "browser_engine": "Safari 18.1",
+        "device_category": "Desktop (Windows 11)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10116",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-28T01:57:48.164557Z",
+      "completion_time_seconds": 153,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "head.of.product75@shopify.com",
+        "job_role": "Head of Product",
+        "company_name": "Shopify Core Platform",
+        "company_size": "5000+",
+        "geographic_country": "Germany"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Multi-Step Wizard Progress Flow",
+        "canvas_usability_rating": 3,
+        "latency_satisfaction": "Very Satisfied",
+        "used_conditional_logic": false
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 6,
+        "nps_category": "Detractor",
+        "renewal_likelihood_pct": 63
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Form submission webhook reliability has been 100% since deployment. Excellent documentation.",
+        "opt_in_product_advisory_council": false,
+        "preferred_contact_method": "Email"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_24108e9a",
+        "browser_engine": "Chrome 131.0",
+        "device_category": "Desktop (macOS)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10117",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-28T05:43:54.576550Z",
+      "completion_time_seconds": 163,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "chief.technology.officer30@palantir.com",
+        "job_role": "Chief Technology Officer",
+        "company_name": "Palantir Foundry",
+        "company_size": "201-1000",
+        "geographic_country": "Australia"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Conditional Field Logic Engine",
+        "canvas_usability_rating": 5,
+        "latency_satisfaction": "Very Satisfied",
+        "used_conditional_logic": false
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 10,
+        "nps_category": "Promoter",
+        "renewal_likelihood_pct": 99
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "The multi-step wizard transition animation feels slick and boosted our checkout conversion by 14%.",
+        "opt_in_product_advisory_council": false,
+        "preferred_contact_method": "Slack Connect"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_05eee1d4",
+        "browser_engine": "Chrome 131.0",
+        "device_category": "Desktop (Windows 11)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10118",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-28T12:04:16.440261Z",
+      "completion_time_seconds": 126,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "senior.data.engineer16@datadog.com",
+        "job_role": "Senior Data Engineer",
+        "company_name": "Datadog Enterprise",
+        "company_size": "201-1000",
+        "geographic_country": "Netherlands"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Schema Compiler & JSON Schema Export",
+        "canvas_usability_rating": 4,
+        "latency_satisfaction": "Neutral",
+        "used_conditional_logic": false
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 8,
+        "nps_category": "Passive",
+        "renewal_likelihood_pct": 94
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "Great developer ergonomics. JSON Schema validation matches our OpenAPI specification perfectly.",
+        "opt_in_product_advisory_council": true,
+        "preferred_contact_method": "Email"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_6e51484d",
+        "browser_engine": "Chrome 131.0",
+        "device_category": "Desktop (Windows 11)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10119",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-28T18:26:14.213210Z",
+      "completion_time_seconds": 168,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "chief.technology.officer82@datadog.com",
+        "job_role": "Chief Technology Officer",
+        "company_name": "Datadog Enterprise",
+        "company_size": "5000+",
+        "geographic_country": "Canada"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Multi-Step Wizard Progress Flow",
+        "canvas_usability_rating": 4,
+        "latency_satisfaction": "Neutral",
+        "used_conditional_logic": true
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 8,
+        "nps_category": "Passive",
+        "renewal_likelihood_pct": 87
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "The multi-step wizard transition animation feels slick and boosted our checkout conversion by 14%.",
+        "opt_in_product_advisory_council": false,
+        "preferred_contact_method": "None"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_479bc637",
+        "browser_engine": "Safari 18.1",
+        "device_category": "Desktop (Linux x86_64)"
+      }
+    },
+    {
+      "submission_id": "SUB-2026-10120",
+      "form_id": "FORM-101",
+      "form_title": "Enterprise Multi-Step Customer Satisfaction & Product Feedback",
+      "submitted_at": "2026-11-28T23:28:59.045702Z",
+      "completion_time_seconds": 97,
+      "is_completed": true,
+      "step_1_identification": {
+        "respondent_email": "chief.technology.officer53@shopify.com",
+        "job_role": "Chief Technology Officer",
+        "company_name": "Shopify Core Platform",
+        "company_size": "5000+",
+        "geographic_country": "Australia"
+      },
+      "step_2_product_usability": {
+        "primary_feature_used": "Conditional Field Logic Engine",
+        "canvas_usability_rating": 3,
+        "latency_satisfaction": "Very Satisfied",
+        "used_conditional_logic": false
+      },
+      "step_3_nps_loyalty": {
+        "nps_score": 6,
+        "nps_category": "Detractor",
+        "renewal_likelihood_pct": 76
+      },
+      "step_4_qualitative_feedback": {
+        "open_feedback": "The conditional branch evaluation is extremely fast and saved our team hours of custom React work.",
+        "opt_in_product_advisory_council": true,
+        "preferred_contact_method": "Email"
+      },
+      "metadata": {
+        "client_ip_hash": "sha256_2314d0c8",
+        "browser_engine": "Safari 18.1",
+        "device_category": "Desktop (Windows 11)"
+      }
+    }
+  ]
+}
